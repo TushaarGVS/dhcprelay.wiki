@@ -1,0 +1,5 @@
+== DHCP Relay Enhancement for ns-3 ==
+
+*'''Project: '''Enabling Support for relays in DHCP as an enhancement to ns-3.
+*'''Students: '''GVS Tushaar: [mailto:tushaargvsg45@gmail.com], Ujjwal Pasupulety: [mailto:ujjwalpasupulety@gmail.com].
+*'''Mentor: '''Ankit Deepak: [mailto:adadeepak8@gmail.com].
